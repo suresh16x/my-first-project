@@ -1,2 +1,1 @@
-# my-first-project
-an ai generated text
+# ai gaming induestry hub
